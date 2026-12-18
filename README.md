@@ -201,14 +201,6 @@ The top two attack the biggest drop-off zone (checkout) and the North Star (orde
 
 ---
 
-## 14. Using this in an interview
-
-| Question type | Example | How to start |
-|---|---|---|
-| **Guesstimate** | "How many orders does Zomato deliver per day in Bangalore?" | Population → online users → ordering users → orders per user per month → divide by 30 |
-| **Strategy** | "Should Zomato launch 10-minute food delivery?" | Who is the user, which occasion, does it cannibalise regular orders, what are the unit economics? |
-| **Product design** | "Design Zomato for elderly users" | Their jobs (health, simplicity) → biggest pain points → 2–3 features → success metric |
-| **Root cause** | "Orders dropped 10% last week. Why?" | Internal vs external → which cities, platforms, segments → funnel step where it broke |
 
 ---
 
